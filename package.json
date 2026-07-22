@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "bun run --hot src/server/index.ts",
-    "build": "bun build src/client/index.tsx --outdir ./dist/client --target browser",
+    "build": "bun build.ts",
     "start": "bun run src/server/index.ts"
   },
   "dependencies": {
