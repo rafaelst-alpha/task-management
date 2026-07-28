@@ -51,6 +51,7 @@ const html = `<!DOCTYPE html>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script defer src="https://analytics-chp27.grupomultilaser.tech/script.js" data-website-id="6a7730bc-d848-4eba-993d-d98e31ac2127"></script>
 </head>
 <body>
   <div id="root"></div>
